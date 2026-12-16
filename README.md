@@ -25,6 +25,14 @@ I'm **Osama**, a frontend developer from Port Said, Egypt. I build Angular apps 
 
 ## 🚀 Featured projects
 
+### 🔵 Dawrak · Bilingual queue management
+
+**Switch from English to Arabic** to see the layout change direction. I used Angular Signals to manage the four-step booking flow. The demo uses sample data while I integrate the NestJS API.
+
+`Angular` `TypeScript` `Signals` `REST APIs`
+
+[**Try Dawrak ↗**](https://daw-rak.vercel.app) &nbsp; / &nbsp; [View code](https://github.com/OsamaSameh27/dawrak)
+
 ### 🟣 Etqan · E-learning platform
 
 **What happens when two students request the last seat?** I used Firestore transactions to check group capacity and added duplicate-request checks. Students can track enrollment updates while teachers review receipts in a separate dashboard.
@@ -33,13 +41,19 @@ I'm **Osama**, a frontend developer from Port Said, Egypt. I build Angular apps 
 
 [**Try Etqan ↗**](https://et-qan.vercel.app) &nbsp; / &nbsp; [View code](https://github.com/OsamaSameh27/Etqan)
 
-### 🔵 Dawrak · Bilingual queue management
+### 🟠 Time Lens · VR experience booking
 
-**Switch from English to Arabic** to see the layout change direction. I used Angular Signals to manage the four-step booking flow. The demo uses sample data while I integrate the NestJS API.
+The Angular site introduces a historical VR experience. Visitors sign in to access the booking form, where the price updates as their selection changes.
 
-`Angular` `TypeScript` `Signals` `REST APIs`
+`Angular` `Angular Material` `Firebase`
 
-[**Try Dawrak ↗**](https://daw-rak.vercel.app) &nbsp; / &nbsp; [View code](https://github.com/OsamaSameh27/dawrak)
+[View code](https://github.com/OsamaSameh27/Time-Lens)
+
+### 🟢 Portfolio · Personal website
+
+My Angular portfolio brings together project demos, source code and contact details.
+
+[View code](https://github.com/OsamaSameh27/portfolio)
 
 ## 📊 GitHub activity
 
